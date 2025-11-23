@@ -1,0 +1,31 @@
+{
+  "documents": [
+    "This chatbot system uses Ollama for local LLM inference. Ollama allows running large language models locally without requiring cloud services. The system supports fine-tuning using LoRA (Low-Rank Adaptation) for efficient training.",
+    "The fine-tuning process uses PyTorch and HuggingFace Transformers. LoRA enables efficient fine-tuning by only training a small subset of parameters. Quantization (4-bit) is used to reduce memory requirements during training.",
+    "RAG (Retrieval-Augmented Generation) enhances the chatbot by retrieving relevant context from a knowledge base before generating responses. This allows the chatbot to provide more accurate and contextually relevant answers.",
+    "The content generator module can create stories, articles, poems, and other creative content. It uses NLP libraries like NLTK and spaCy for text processing and keyword extraction.",
+    "The system architecture includes: 1) Fine-tuning module for model training, 2) Inference engine for chat, 3) Content generator for creative content, 4) RAG system for knowledge retrieval, 5) Web interface built with Flask."
+  ],
+  "metadata": [
+    {
+      "source": "System Architecture",
+      "category": "Technology"
+    },
+    {
+      "source": "Fine-tuning",
+      "category": "Technology"
+    },
+    {
+      "source": "RAG System",
+      "category": "Technology"
+    },
+    {
+      "source": "Content Generation",
+      "category": "Features"
+    },
+    {
+      "source": "System Architecture",
+      "category": "Architecture"
+    }
+  ]
+}
